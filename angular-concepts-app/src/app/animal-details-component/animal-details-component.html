@@ -1,1 +1,53 @@
-<p>animal-details-component works!</p>
+<h1>{{ animalName }}</h1>
+<!-- Interpolation -->
+
+<img [src]="animalImage" width="200">
+<!-- Property Binding -->
+
+<br><br>
+
+<button (click)="changeAnimal()">
+  Change Animal
+</button>
+<!-- Event Binding -->
+
+<br><br>
+
+<input [(ngModel)]="animalName" placeholder="Enter animal name to change title">
+<!-- Two-way Binding -->
+
+<hr>
+
+<h3>Parent Message:</h3>
+
+<p>{{ parentMessage }}</p>
+<!-- Parent -> Child Communication -->
+
+<hr>
+
+<!-- Structural Directive -->
+<button (click)="toggleInfo()">Toggle Info</button>
+<div *ngIf="showInfo">
+  Animal information is visible.
+</div>
+
+<hr>
+
+<!-- Structural Directive -->
+<ul>
+  <li *ngFor="let animal of animals">
+    {{ animal }}
+  </li>
+</ul>
+
+<hr>
+
+<!-- Attribute Directive -->
+<p [ngStyle]="{ color: 'blue' }">
+  Styled using ngStyle
+</p>
+
+<!-- Attribute Directive -->
+<p [ngClass]="'highlight'">
+  Styled using ngClass
+</p>

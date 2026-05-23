@@ -1,2 +1,8 @@
-<h1>Angular Concepts App</h1>
-<router-outlet />
+<!-- this is the root component of the application, it is the first component that gets loaded when the application starts -->
+
+<!-- he appMessage variable is passed to the AnimalDetailsComponent as an input property using property binding. -->
+<app-animal-details-component
+  [parentMessage]="appMessage"
+  (childEvent)="handleChildEvent($event)">
+</app-animal-details-component>
+<router-outlet></router-outlet>
